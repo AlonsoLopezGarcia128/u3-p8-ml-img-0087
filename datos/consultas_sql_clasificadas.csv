@@ -1,0 +1,13 @@
+Query_ID,Tiempo_Ejecucion_ms,Filas_Escaneadas,Optimizacion,Segmento,Rendimiento,Recomendacion
+QRY-001,2,10,Indexada,1,Alto rendimiento,Mantener la optimización actual y monitorear el rendimiento
+QRY-002,4,25,Caché,1,Alto rendimiento,Mantener la optimización actual y monitorear el rendimiento
+QRY-003,3,15,Indexada,1,Alto rendimiento,Mantener la optimización actual y monitorear el rendimiento
+QRY-004,5,30,Clave Primaria,1,Alto rendimiento,Mantener la optimización actual y monitorear el rendimiento
+QRY-005,4500,5000000,Full Table Scan,0,Rendimiento medio,Revisar índices y optimizar consultas para reducir el tiempo
+QRY-006,5200,6500000,Sin Índice,2,Bajo rendimiento,"Priorizar la optimización: revisar índices, filtros y Full Table Scan"
+QRY-007,4800,5800000,Reporte Pesado,0,Rendimiento medio,Revisar índices y optimizar consultas para reducir el tiempo
+QRY-008,6000,7000000,Full Table Scan,2,Bajo rendimiento,"Priorizar la optimización: revisar índices, filtros y Full Table Scan"
+QRY-009,350,15000,Join Moderado,1,Alto rendimiento,Mantener la optimización actual y monitorear el rendimiento
+QRY-010,420,18000,Filtro Fecha,1,Alto rendimiento,Mantener la optimización actual y monitorear el rendimiento
+QRY-011,310,12000,Join Moderado,1,Alto rendimiento,Mantener la optimización actual y monitorear el rendimiento
+QRY-012,400,16000,Subconsulta,1,Alto rendimiento,Mantener la optimización actual y monitorear el rendimiento

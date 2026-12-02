@@ -1,0 +1,13 @@
+Query_ID,Tiempo_Ejecucion_ms,Filas_Escaneadas,Optimizacion
+QRY-001,2,10,Indexada
+QRY-002,4,25,Caché
+QRY-003,3,15,Indexada
+QRY-004,5,30,Clave Primaria
+QRY-005,4500,5000000,Full Table Scan
+QRY-006,5200,6500000,Sin Índice
+QRY-007,4800,5800000,Reporte Pesado
+QRY-008,6000,7000000,Full Table Scan
+QRY-009,350,15000,Join Moderado
+QRY-010,420,18000,Filtro Fecha
+QRY-011,310,12000,Join Moderado
+QRY-012,400,16000,Subconsulta
